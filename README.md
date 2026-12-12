@@ -1,8 +1,8 @@
 # The Fridge at 3 A.M. — Dumpling Spa Night
 
 ![bounty](https://make.fun/badge/u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d.svg)
-![rank](https://make.fun/badge/chimu1234/makefun-fridge-3am/rank.svg)
-![reward](https://make.fun/badge/chimu1234/makefun-fridge-3am/reward.svg)
+![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d/chimu1234/makefun-fridge-3am/rank.svg)
+![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d/chimu1234/makefun-fridge-3am/reward.svg)
 
 Entry for the make.fun bounty
 [One Image: The Fridge at 3 A.M.](https://make.fun/bounty/u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d).
